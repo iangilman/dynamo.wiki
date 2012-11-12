@@ -14,7 +14,7 @@ There are three essential aspects in this definition:
 
 ​1. multiple elements (or parts or nodes or hubs)
 
-​2. interconnection between these elements
+​2. interconnection among these elements
 
 ​3. a wholeness to the group of elements and connections such that all
 the essential elements are included and extraneous elements are not
@@ -24,15 +24,15 @@ Here is a graphic that illustrates these aspects:
 
 ![sys1]
 
-(Sometimes the term “system” is used as a synonym for “set” – i.e.
+(Sometimes the term “system” is used as a synonym for “set” – i.e.,
 simply a group of elements. We won’t be doing that here since for Dynamo
-the connections between elements are an essential aspect of what make a
+the connections among elements are an essential aspect of what makes a
 system.)
 
 **Systems 201**
 
 The above definition is a good start and gets us in the right ballpark,
-but it leave out some things that are important for understanding
+but it leaves out some things that are important for understanding
 “systems” in Dynamo.
 
 ​1. *“Systems” are mental models.* We create them to help us understand
@@ -65,7 +65,7 @@ system made up of elements like the digestive system, the circulatory
 system, the nervous system, the skeletal system, etc. Each one of these
 subsystems is also made up of yet-more-detailed subsystems. For example,
 the digestive system includes the mouth system, the stomach, the
-intestines, etc. and each of these is further made up of more
+intestines, etc., and each of these is further made up of more
 subsystems.
 
 I’ve just spoken of all these as if the real body was divided up this
@@ -83,7 +83,7 @@ comprehend systems. Our minds can work with only a limited amount of
 information at one time. Nesting allows us to group the world into
 understandable chunks.
 
-​3. *Realistic systems are open.* In theory a system can be completely
+​3. *Realistic systems are open.* In theory, a system can be completely
 self-contained with no connection to anything else. This is known as a
 closed system. Alternatively, a system can have connections beyond
 itself – i.e. be a subsystem of something larger. This is known as an
@@ -91,7 +91,7 @@ open system. This is a nice intellectual distinction, but if you are
 attempting to model real-world phenomena most of the time you will want
 your system model to be open. Another way to say this is that you will
 want to treat each system as a subsystem of its context and explicitly
-acknowledge it connections to its context.
+acknowledge its connections to its context.
 
 Here is an illustration of a more realistic system model:
 
@@ -100,13 +100,12 @@ Here is an illustration of a more realistic system model:
 You may wonder, "Why not just expand the boundary to include *context 1*
 and *context 2*?" Sometimes that will make sense, but then there will be
 a still larger context to be considered. In order to keep your system
-model manageable you will need to draw the boundary somewhere. Consider,
-for example, the human digestive system as an example. This system takes
+model manageable, you will need to draw the boundary somewhere. Consider the human digestive system as an example. This system takes
 in food and puts out waste. The food comes from somewhere and the waste
 must go somewhere, but those details are not so important if your
 purpose is to understand the digestive system. So it makes sense to put
 the source of the food and the destination of the waste in the context.
-This explicitly acknowledges their role without having to go into their
+This explicitly acknowledges their roles without having to go into their
 details.
 
 **Systems 301**
@@ -119,7 +118,7 @@ few:
 
 The internet and the road system are good examples of networks. These
 are systems where the primary purpose is to enable the movement of
-multiple chunks (of information or vehicles) from many starting points
+multiple chunks (information or vehicles) from many starting points
 to many ending points. That is, the same underlying infrastructure gets
 used to create a lot of different individual pathways. The chunks travel
 along the connectors (cables or roads) from one element (routers or
@@ -174,7 +173,7 @@ System models can usefully be understood as being composed of up to
 three layers:
 
 ​1. *The map layer*. This is the graphic arrangement of shapes (for
-elements) and lines (for connectors) that show the relationship among
+elements) and lines (for connectors) that shows the relationship among
 all of these parts of the system. All of the illustrations on this page
 are examples of system model maps.
 
@@ -187,14 +186,14 @@ effective working memory. You can do this in part with a simple list of
 element names, but lists can’t convey relationships the way that a
 two-dimensional map – with connectors as well as elements – can.
 
-For many people in many situations a system model map may be all they
+For many people in many situations, a system model map may be all they
 need to gain useful insight. In more demanding or complex situations,
 the map provides a great index and overview for the system model.
 
 ​2. *The description layer.* All of the maps we have used as
 illustrations have labels on the different parts of the map. You can
-think of these labels as short descriptions. These many be all that is
-needed especially if those using the model have a shared understand of
+think of these labels as short descriptions. These may be all that are
+needed, especially if those using the model have a shared understanding of
 just what those labels stand for. In this case the description layer is
 contained on the map layer.
 
@@ -203,8 +202,8 @@ knowledge about a system. Each part on a map could be hyperlinked to
 descriptions, as extensive as needed, of the nature and role of each
 part. This becomes especially valuable for collaborative system models
 and when the model serves as a repository of institutional or group
-knowledge. In these cases the system map can serve as an index into a
-hyperlinked body of material separate (but linked to) the map layer.
+knowledge. In these cases, the system map can serve as an index into a
+hyperlinked body of material separate from (but linked to) the map layer.
 
 ​3. *The simulation layer*. When the behavior of the system model can be
 represented mathematically, then the equations that represent that
