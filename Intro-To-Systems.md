@@ -49,7 +49,7 @@ doesn’t. In any case, your choice (and it is a choice) of how to do the
 *real-world -\> map* simplification will depend on your purpose in
 making the model.
 
-Like maps, the boundary of a system model is also a choice, a choice
+As with map boundaries, the boundary of a system model is also a choice, a choice
 that depends on your purpose in making the model as well as your
 understanding of the real-world dynamics that you are attempting to
 model. As with simplification *within* the model, a poorly chosen
