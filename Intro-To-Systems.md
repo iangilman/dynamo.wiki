@@ -22,7 +22,7 @@ included.
 
 Here is a graphic that illustrates these aspects:
 
-<span style="font: 12.0px Helvetica">![Pasted Graphic.pdf][]</span>
+![sys1]
 
 (Sometimes the term “system” is used as a synonym for “set” – i.e.
 simply a group of elements. We won’t be doing that here since for Dynamo
@@ -95,7 +95,7 @@ acknowledge it connections to its context.
 
 Here is an illustration of a more realistic system model:
 
-<span style="font: 12.0px Helvetica">![Pasted Graphic 2.pdf][]</span>
+![sys2]
 
 You may wonder, "Why not just expand the boundary to include *context 1*
 and *context 2*?" Sometimes that will make sense, but then there will be
@@ -136,7 +136,7 @@ activity is undertaken and produces an outcome. Depending on the
 outcome, a decision is made as to which activity to undertake next.
 Here’s an example for the process of driving to a goal:
 
-<span class="Apple-converted-space"> </span><span style="font: 12.0px Helvetica">![Flowchart\_Showing\_Driving\_to\_a\_Goal.png][]</span>
+![Flowchart][]
 
 The connectors show which activity or decision needs to be undertaken
 next. This kind of system model is helpful for describing,
@@ -154,7 +154,7 @@ natural systems. Most such models also use a second set of connectors
 and elements that carry and combine information. Here is an example from
 the system modeling software STELLA:
 
-<span class="Apple-converted-space"> </span><span style="font: 12.0px Helvetica">![nitrocycle.png][]</span>
+![nitrocycle][]
 
 The rectangles are stocks. The blue double lines are the “piping” for
 flows. The circles with handles on the top on the pipes are valves that
@@ -219,8 +219,8 @@ software.
   [1]: http://www.thefreedictionary.com/system
   [2]: http://www.merriam-webster.com/dictionary/system
   [3]: http://en.wikipedia.org/wiki/System
-  [Pasted Graphic.pdf]: file:///Pasted%20Graphic.pdf
+  [sys1]: http://www.context.org/wp-content/uploads/siteimages/sys1.png
   [the map is not the territory]: http://en.wikipedia.org/wiki/Map%E2%80%93territory_relation
-  [Pasted Graphic 2.pdf]: file:///Pasted%20Graphic%202.pdf
-  [Flowchart\_Showing\_Driving\_to\_a\_Goal.png]: file:///Flowchart_Showing_Driving_to_a_Goal.png
-  [nitrocycle.png]: file:///nitrocycle.png
+  [sys2]: http://www.context.org/wp-content/uploads/siteimages/sys2.png
+  [Flowchart]: http://upload.wikimedia.org/wikipedia/commons/3/37/Flowchart_Showing_Driving_to_a_Goal.png
+  [nitrocycle]: http://www.context.org/wp-content/uploads/siteimages/nitrocycle.png
