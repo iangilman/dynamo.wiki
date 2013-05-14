@@ -1,4 +1,4 @@
-* [InsightMaker](http://insightmaker.com)
+* [InsightMaker](http://insightmaker.com) - [source](https://github.com/scottfr/insightmaker)
 * [Scapple](http://www.literatureandlatte.com/scapple.php)
 * [Stella/iThink](http://www.iseesystems.com)
 * [OmniGraffle](http://www.omnigroup.com/products/omnigraffle/)
